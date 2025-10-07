@@ -1,40 +1,247 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-	<head>
-		<meta charset="utf-8">
-		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
 
-		<title>reveal.js</title>
+    <title>Workshop al-Azhar GW</title>
 
-		<link rel="stylesheet" href="dist/reset.css">
-		<link rel="stylesheet" href="dist/reveal.css">
-		<link rel="stylesheet" href="dist/theme/black.css">
+    <link rel="stylesheet" href="dist/reset.css" />
+    <link rel="stylesheet" href="dist/reveal.css" />
+    <link rel="stylesheet" href="dist/theme/sky.css" />
+    <style>
+      .judul {
+        font-weight: bolder;
+        font-size: 7rem;
+      }
 
-		<!-- Theme used for syntax highlighted code -->
-		<link rel="stylesheet" href="plugin/highlight/monokai.css">
-	</head>
-	<body>
-		<div class="reveal">
-			<div class="slides">
-				<section>Slide 1</section>
-				<section>Slide 2</section>
-			</div>
-		</div>
+      .komposisi {
+        font-weight: 900;
+        font-size: 2rem;
+      }
 
-		<script src="dist/reveal.js"></script>
-		<script src="plugin/notes/notes.js"></script>
-		<script src="plugin/markdown/markdown.js"></script>
-		<script src="plugin/highlight/highlight.js"></script>
-		<script>
-			// More info about initialization & config:
-			// - https://revealjs.com/initialization/
-			// - https://revealjs.com/config/
-			Reveal.initialize({
-				hash: true,
+      .penuh {
+        width: full;
+        height: 100vh;
+        display: inline-block;
+      }
 
-				// Learn about plugins: https://revealjs.com/plugins/
-				plugins: [ RevealMarkdown, RevealHighlight, RevealNotes ]
-			});
-		</script>
-	</body>
+      .potrait {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        width: auto;
+      }
+
+      .photo {
+        border-radius: 50px;
+      }
+    </style>
+
+    <!-- Theme used for syntax highlighted code -->
+    <link rel="stylesheet" href="plugin/highlight/monokai.css" />
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+        <section>
+          <div class="penuh">
+            <img src="assets/slide 2 foto (1).jpg" class="photo" />
+            <img src="assets/slide 2 foto (2).jpg" class="photo" />
+          </div>
+        </section>
+        <section data-background-image="assets\slide 1 background.png">
+          <h2 style="color: aliceblue">Mobile Photography</h2>
+          <h4 style="color: aliceblue">Composition</h4>
+        </section>
+        <section>
+          <h5>What is Composition?</h5>
+          <p class="komposisi">
+            Composition is <br />how we arrange the things inside the frame
+            <br />so that the photo looks pleasing and<br />
+            tells a story
+          </p>
+        </section>
+        <section>
+          <section>
+            <p class="judul">Rule of Thirds</p>
+            <p>Placing the subject along the grid lines or intersection</p>
+          </section>
+          <section>
+            <img src="assets/ruleofthirds0.JPG" class="photo" />
+          </section>
+          <section>
+            <div class="potrait">
+              <img src="assets/ruleofthirds.jpeg" class="photo" />
+            </div>
+          </section>
+          <section>
+            <img src="assets/ruleofthirds2.jpeg" class="photo" />
+          </section>
+        </section>
+        <section>
+          <section>
+            <p class="judul">Leading Lines</p>
+            <p>
+              Using lines in the scene to lead the viewer's eyes to the main
+              subject
+            </p>
+          </section>
+          <section>
+            <img src="assets/leadinglines0.JPG" class="photo" />
+          </section>
+          <section>
+            <div class="potrait">
+              <img src="assets/leadinglines.jpeg" class="photo" />
+            </div>
+          </section>
+          <section>
+            <div class="potrait">
+              <img src="assets/leadinglines2.jpeg" class="photo" />
+            </div>
+          </section>
+        </section>
+        <section>
+          <section>
+            <p class="judul">Negative Space</p>
+            <p>
+              Leaving empty space around the subject for simplicity and focus
+            </p>
+          </section>
+          <section>
+            <img src="assets/negativespace0.jpg" class="photo" />
+          </section>
+          <section>
+            <div class="potrait">
+              <img src="assets/negativespace.jpeg" class="photo" />
+            </div>
+          </section>
+          <section>
+            <div class="potrait">
+              <img src="assets/negativespace2.jpg" class="photo" />
+            </div>
+          </section>
+        </section>
+        <section>
+          <section>
+            <p class="judul">Symmetry</p>
+            <p>Highlighting visual balance</p>
+          </section>
+          <section>
+            <img src="assets/symmetry0.jpg" class="photo" />
+          </section>
+          <section>
+            <div class="potrait">
+              <img src="assets/symmetry.JPG" class="photo" />
+            </div>
+          </section>
+          <section>
+            <div class="potrait">
+              <img src="assets/symmetry2.jpeg" class="photo" />
+            </div>
+          </section>
+        </section>
+        <section>
+          <section>
+            <p class="judul">Reflection</p>
+            <p>Using reflection to create symmetry and beauty</p>
+          </section>
+          <section>
+            <img src="assets/reflection0.jpg" class="photo" />
+          </section>
+          <section>
+            <div class="potrait">
+              <img src="assets/reflection.jpeg" class="photo" />
+            </div>
+          </section>
+          <section>
+            <div class="potrait">
+              <img src="assets/reflection2.jpeg" class="photo" />
+            </div>
+          </section>
+        </section>
+        <section>
+          <section>
+            <p class="judul">Depth</p>
+            <p>
+              Combining foreground, middle, and background to create sense of
+              depth
+            </p>
+          </section>
+          <section>
+            <img src="assets/depth0.jpg" class="photo" />
+          </section>
+          <section>
+            <div class="potrait">
+              <img src="assets/depth.jpeg" class="photo" />
+            </div>
+          </section>
+          <section>
+            <div class="potrait">
+              <img src="assets/depth2.jpeg" class="photo" />
+            </div>
+          </section>
+        </section>
+        <section>
+          <section>
+            <p class="judul">Frame in Frame</p>
+            <p>
+              Using surrounding elements to frame the subject and draw attention
+              inward
+            </p>
+          </section>
+          <section>
+            <img src="assets/frameinframe0.jpg" class="photo" />
+          </section>
+          <section>
+            <div class="potrait">
+              <img src="assets/frameinframe.jpeg" class="photo" />
+            </div>
+          </section>
+          <section>
+            <div class="potrait">
+              <img src="assets/frameinframe2.webp" class="photo" />
+            </div>
+          </section>
+        </section>
+        <section>
+          <section>
+            <p class="judul">Silhouette</p>
+            <p>
+              Showing the subject as a dark shape againts a bright background
+              for a dramatic effect
+            </p>
+          </section>
+          <section>
+            <div class="potrait">
+              <img src="assets/silhouette0.jpg" class="photo" />
+            </div>
+          </section>
+          <section>
+            <div class="potrait">
+              <img src="assets/silhouette.jpeg" class="photo" />
+            </div>
+          </section>
+        </section>
+      </div>
+    </div>
+
+    <script src="dist/reveal.js"></script>
+    <script src="plugin/notes/notes.js"></script>
+    <script src="plugin/markdown/markdown.js"></script>
+    <script src="plugin/highlight/highlight.js"></script>
+    <script>
+      // More info about initialization & config:
+      // - https://revealjs.com/initialization/
+      // - https://revealjs.com/config/
+      Reveal.initialize({
+        hash: true, // Learn about plugins: https://revealjs.com/plugins/
+        plugins: [RevealMarkdown, RevealHighlight, RevealNotes],
+      });
+    </script>
+  </body>
 </html>
